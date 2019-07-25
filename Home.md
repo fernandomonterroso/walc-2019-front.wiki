@@ -5,4 +5,4 @@ ng g m components/sede
 
  COMANDO 2
 
-ng g c components/sede
+ ng g c components/sede --routing
